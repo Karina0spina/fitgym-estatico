@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitGym - Gestión de Clases</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">FitGym</div>
+        <nav>
+            <a href="#dashboard" id="nav-dashboard">Dashboard</a>
+            <a href="#clases" id="nav-clases">Clases</a>
+            <a href="#admin" id="nav-admin" style="display:none;">Admin</a>
+            <a href="#login" id="nav-login">Iniciar Sesión</a>
+            <a href="#" id="nav-logout" style="display:none;">Cerrar Sesión</a>
+        </nav>
+    </header>
+
+    <main id="app-container">
+        <h1>Bienvenido a FitGym</h1>
+        <p>Inicia sesión o regístrate para ver las clases.</p>
+        <button onclick="router.navigate('#login')">Ir a Login</button>
+    </main>
+
+    <footer class="footer">
+        © 2025 FitGym. Todos los derechos reservados.
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
